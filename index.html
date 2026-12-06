@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <meta name="description" content="सहचर - सहानुभूति, बुद्ध विचार, सामाजिक सेवा और सकारात्मक संदेशों का मंच">
+    <meta name="description" content="सहचर - करुणा, बुद्ध विचार, सामाजिक सेवा और सकारात्मक संदेशों का मंच">
     <meta name="theme-color" content="#244f45">
-    <meta property="og:title" content="सहचर | Sahchar — सहानुभूति का साथी">
+    <meta property="og:title" content="सहचर | Sahchar — करुणा का साथी">
     <meta property="og:description" content="बुद्ध की शिक्षाओं, सकारात्मक सोच और सामाजिक सहयोग के साथ एक शांत, बेहतर दिन की ओर।">
     <title>SahcharAI | सहचर – बुद्ध विचार और AI का साथी</title>
-    <meta name="description" content="SahcharAI - बुद्ध की सहानुभूति और आधुनिक कृत्रिम बुद्धिमत्ता (AI) का अनूठा मंच। चैट, वॉयस, इमेज, वीडियो और ज्ञान का साथी।">
+    <meta name="description" content="SahcharAI - बुद्ध की करुणा और आधुनिक कृत्रिम बुद्धिमत्ता (AI) का अनूठा मंच। चैट, वॉयस, इमेज, वीडियो और ज्ञान का साथी।">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -865,7 +865,7 @@
         .hero-insight {
             display: grid; width: 45%; aspect-ratio: 1; place-content: center;
             border: 2px solid rgba(246,213,143,.6); border-radius: 50%;
-            background: #ffffff url('./logo.png');
+            background: #ffffff url('https://prakash4every.github.io/sahchar/logo.png');
             background-size: cover;
             background-position: center;
             box-shadow: 0 0 55px rgba(246,213,143,.3);
@@ -1239,7 +1239,7 @@
         <div class="card" style="text-align:center; max-width:800px; margin:auto;">
             <p style="font-size:1.15rem;">
                 सहचर एक ऐसा मंच है जहाँ हम भगवान बुद्ध की शिक्षाओं, सकारात्मक संदेशों, 
-                सहानुभूति, जागरूकता और सामाजिक सहयोग के विचारों को एक साथ लाते हैं।<br><br>
+                करुणा, जागरूकता और सामाजिक सहयोग के विचारों को एक साथ लाते हैं।<br><br>
                 हमारा लक्ष्य है – हर व्यक्ति के मन में शांति और समाज में सहानुभूति का प्रसार करना।
             </p>
         </div>
@@ -1315,7 +1315,7 @@
     </section>
 
     <section>
-        <h2>सहानुभूति का संदेश</h2>
+        <h2>करुणा का संदेश</h2>
         <div class="card">
             <p class="quote">
                 “घृणा से घृणा कभी समाप्त नहीं होती,<br>प्रेम से ही घृणा समाप्त होती है।”
@@ -1337,6 +1337,34 @@
         </div>
     </section>
 
+    
+    <!-- ============================================================ -->
+    <!-- ===== AI THOUGHT & FACEBOOK POST WIDGET ===== -->
+    <!-- ============================================================ -->
+    <section style="padding: 3rem 1rem; max-width: 900px; margin: 0 auto; text-align: center;">
+        <div class="card" style="background: white; border-radius: 24px; padding: 2.5rem; box-shadow: var(--shadow);">
+            <h3 style="font-family: 'Noto Serif Devanagari', serif; color: var(--primary); font-size: 1.8rem; margin-bottom: 0.8rem;">🌿 नया AI विचार और Facebook ऑटो-पोस्ट</h3>
+            <p style="color: var(--text-light); margin-bottom: 1.8rem;">एक क्लिक में नया AI बुद्ध विचार (नए सुंदर लेआउट के साथ) बनाएं, और सीधे Facebook पेज पर साझा करें।</p>
+
+            <div id="aiThoughtPreviewContainer" style="display: none; margin-bottom: 1.5rem; text-align: center;">
+                <img id="aiThoughtImg" src="" alt="Buddha Thought Preview" style="width: 100%; max-width: 450px; height: auto; border-radius: 16px; box-shadow: 0 12px 30px rgba(0,0,0,0.2); margin: 0 auto 1rem; display: block;" />
+                <p id="aiThoughtText" style="font-family: 'Noto Serif Devanagari', serif; font-size: 1.25rem; font-weight: 600; color: var(--primary); max-width: 650px; margin: 0 auto 1.2rem; line-height: 1.6;"></p>
+                <div id="aiPostStatus" style="font-weight: 500; margin-bottom: 1rem; font-size: 0.95rem;"></div>
+            </div>
+
+            <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+                <button id="generateThoughtBtn" class="btn" onclick="generateAIThoughtForWeb()">✨ नया AI विचार बनाएं</button>
+                <button id="regenerateThoughtBtn" class="btn wisdom-btn-secondary" style="display: none; background: #e2e8f0; color: var(--text-dark);" onclick="generateAIThoughtForWeb()">🔄 Dobara Banayein</button>
+                <button id="shareFbThoughtBtn" class="btn" style="display: none; background: #1877f2;" onclick="shareThoughtFacebook()">📘 Facebook पर शेयर करें</button>
+                <button id="shareTwitterThoughtBtn" class="btn" style="display: none; background: linear-gradient(135deg, #000000, #1f2937); color: #ffffff;" onclick="shareThoughtTwitter()">𝕏 Twitter (X) शेयर</button>
+                <button id="shareWhatsAppThoughtBtn" class="btn" style="display: none; background: #25D366; color: #ffffff;" onclick="shareThoughtWhatsApp()">💬 WhatsApp शेयर</button>
+                <button id="copyThoughtBtn" class="btn" style="display: none; background: #475569; color: #ffffff;" onclick="copyThoughtToClipboard()">📋 विचार व #हैशटैग कॉपी</button>
+                <button id="postToFbBtn" class="btn" style="display: none; background: #2563eb;" onclick="postThoughtToFacebook()">🚀 पेज ऑटो-पोस्ट</button>
+            </div>
+            <div id="aiThoughtSpinner" class="thought-spinner" style="margin-top: 1rem;"></div>
+        </div>
+    </section>
+  
     <section id="videos">
         <h2>वीडियो गैलरी</h2>
         <p style="text-align:center; color:#555; margin-bottom:2rem;">
@@ -1348,10 +1376,10 @@
     <section id="gallery">
         <h2>हमारी गैलरी</h2>
         <div class="gallery" id="image-gallery">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Buddha_statue_Sarnath.jpg/800px-Buddha_statue_Sarnath.jpg" alt="Buddha Statue Sarnath" loading="lazy">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Buddha_statue_at_Kusinara.jpg/800px-Buddha_statue_at_Kusinara.jpg" alt="Buddha Statue Kusinara" loading="lazy">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Buddha_at_Kamakura.jpg/800px-Buddha_at_Kamakura.jpg" alt="Buddha Kamakura" loading="lazy">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Great_Buddha_at_Lingyin_Temple.jpg/800px-Great_Buddha_at_Lingyin_Temple.jpg" alt="Lingyin Temple Buddha" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1543807535-eceef0bc6599?auto=format&fit=crop&w=800&q=80" alt="Buddha Meditation" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?auto=format&fit=crop&w=800&q=80" alt="Zen Peace" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80" alt="Meditation Sunrise" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1528715471579-d1bcf0ba1e83?auto=format&fit=crop&w=800&q=80" alt="Temple Nature" loading="lazy">
         </div>
     </section>
 
@@ -1403,26 +1431,34 @@
                 <a href="https://t.me/SahcharAIBot" target="_blank" class="btn" style="background: linear-gradient(135deg, #0088cc, #006699);">
                     ✈️ Telegram Bot
                 </a>
-                <a href="https://wa.me/919431435984?text=नमस्ते%20सहचर%20AI,%20मैं%20चैट%20करना%20चाहता हूँ।" target="_blank" class="btn" style="background: linear-gradient(135deg, #25D366, #128C7E);">
+                <a href="https://wa.me/15558925074?text=नमस्ते%20सहचर%20AI,%20मैं%20चैट%20करना%20चाहता हूँ।" target="_blank" class="btn" style="background: linear-gradient(135deg, #25D366, #128C7E);">
                     💬 WhatsApp Chatbot
                 </a>
                 <a href="https://www.facebook.com/prakash4every31" target="_blank" class="btn" style="background: linear-gradient(135deg, #1877f2, #145dbf);">
                     📘 Facebook Page
                 </a>
-                <a href="https://instagram.com/prakash4every" target="_blank" class="btn" style="background: linear-gradient(135deg, #f09433, #dc2743, #bc1888);">
+                <a href="https://instagram.com/sahcharai" target="_blank" class="btn" style="background: linear-gradient(135deg, #f09433, #dc2743, #bc1888);">
                     📷 Instagram
                 </a>
+                <a href="https://x.com/rpk200815" target="_blank" class="btn" style="background: linear-gradient(135deg, #000000, #1f2937); color: #ffffff;">
+                    𝕏 Twitter (X)
+                </a>
             </div>
-            <a href="https://www.facebook.com/share/188ZTezbTo/" target="_blank" class="btn">
-               Facebook शेयर लिंक
-            </a>
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 1rem;">
+                <a href="https://www.facebook.com/share/188ZTezbTo/" target="_blank" class="btn">
+                   Facebook शेयर लिंक
+                </a>
+                <a href="https://x.com/intent/tweet?text=सहचर%20AI%20-%20भगवान%20बुद्ध%20के%20प्रेरक%20विचार%20और%20स्मार्ट%20AI%20साथी!&url=https%3A%2F%2Fprakash4every.github.io%2Fsahchar%2F" target="_blank" class="btn" style="background: linear-gradient(135deg, #000000, #1f2937); color: #ffffff;">
+                   𝕏 शेयर लिंक
+                </a>
+            </div>
         </div>
     </section>
 
     </main>
 
     <footer>
-        <p>© 2026 SahcharAI (सहचर) | सभी अधिकार सुरक्षित | सहानुभूति और AI से प्रेरित</p>
+        <p>© 2026 SahcharAI (सहचर) | सभी अधिकार सुरक्षित | करुणा और AI से प्रेरित</p>
         <p style="margin-top: 0.5rem;">
             <a href="https://prakash4every.github.io/sahchar-privacy/" target="_blank" rel="noopener noreferrer" style="color: #f6d58f; text-decoration: underline;">
                 🔒 Privacy Policy
@@ -1433,7 +1469,7 @@
     <!-- ============================================================ -->
     <!-- ===== CHATBOT & WHATSAPP FLOAT ===== -->
     <!-- ============================================================ -->
-    <a id="whatsappFloatBtn" href="https://wa.me/919431435984?text=नमस्ते%20सहचर%20AI,%20मैं%20चैट%20करना%20चाहता हूँ।" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Chatbot से बात करें">
+    <a id="whatsappFloatBtn" href="https://wa.me/15558925074?text=नमस्ते%20सहचर%20AI,%20मैं%20चैट%20करना%20चाहता हूँ।" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Chatbot से बात करें">
         💬
     </a>
     <button id="sahcharChatBtn" type="button" aria-label="सहचर AI चैट खोलें">🧘</button>
@@ -1452,8 +1488,6 @@
         </div>
         <div id="sahcharInputBox">
             <input type="text" id="sahcharInput" aria-label="अपना प्रश्न पूछिए" placeholder="अपना प्रश्न पूछिए..." />
-            <input type="file" id="chatFileInput" accept="image/*,application/pdf" style="display:none" onchange="handleChatFileUpload(event)">
-            <button id="uploadBtn" onclick="document.getElementById('chatFileInput').click()" title="Upload Image or PDF">📎</button>
             <button id="plusBtn" onclick="openFeatureModal()" title="Features">+</button>
             <button id="micBtn" onclick="startSahcharVoice()" title="Voice Input">🎤</button>
             <button id="sendBtn" onclick="sendSahcharMsg()">➤</button>
@@ -1716,30 +1750,13 @@
         async function loadVideos() {
             const videoGallery = document.querySelector('.video-gallery');
             if (!videoGallery) return;
-            let videoFiles = [];
-            try {
-                const apiUrl = 'https://api.github.com/repos/prakash4every/sahchar/contents/video';
-                const response = await fetch(apiUrl, { headers: { 'Accept': 'application/vnd.github.v3+json' } });
-                if (response.ok) {
-                    const files = await response.json();
-                    videoFiles = files.filter(file => file.name.toLowerCase().endsWith('.mp4')).map(f => ({
-                        name: f.name,
-                        download_url: f.download_url,
-                        quote: getRandomVideoMessage(),
-                        desc: f.name.replace('.mp4', '').replace(/[_-]/g, ' ')
-                    }));
-                }
-            } catch (e) {
-                console.warn("GitHub video fetch note:", e);
-            }
 
-            if (videoFiles.length === 0) {
-                videoFiles = [
-                    { name: "Ocean Meditation", download_url: "https://vjs.zencdn.net/v/oceans.mp4", quote: "शांति भीतर से आती है, बाहर मत खोजो।", desc: "ध्यान और शांति का अनुभव" },
-                    { name: "Nature Blooming", download_url: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4", quote: "जागरूकता ही मुक्ति का मार्ग है।", desc: "प्रकृति और जीवन की खिले हुए फूल जैसी सुंदरता" },
-                    { name: "Cinematic Journey", download_url: "https://media.w3.org/2010/05/sintel/trailer.mp4", quote: "जो सोचते हैं वही बनते हैं।", desc: "जीवन की रोमांचक और प्रेरणादायक यात्रा" }
-                ];
-            }
+            // 1. Render immediate fallback videos so gallery is NEVER blank
+            let videoFiles = [
+                { name: "Ocean Meditation", source: "https://vjs.zencdn.net/v/oceans.mp4", quote: "शांति भीतर से आती है, बाहर मत खोजो।", desc: "ध्यान और शांति का अनुभव" },
+                { name: "Nature Blooming", source: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4", quote: "जागरूकता ही मुक्ति का मार्ग है।", desc: "प्रकृति और जीवन की खिले हुए फूल जैसी सुंदरता" },
+                { name: "Cinematic Journey", source: "https://media.w3.org/2010/05/sintel/trailer.mp4", quote: "जो सोचते हैं वही बनते हैं।", desc: "जीवन की रोमांचक और प्रेरणादायक यात्रा" }
+            ];
 
             videoGallery.innerHTML = '';
             videoFiles.forEach(file => {
@@ -1747,7 +1764,7 @@
                 card.className = 'video-card';
                 card.innerHTML = `
                     <video controls preload="none" poster="">
-                        <source src="${file.download_url}" type="video/mp4">
+                        <source src="${file.source}" type="video/mp4">
                         ब्राउज़र वीडियो सपोर्ट नहीं करता।
                     </video>
                     <div class="video-info">
@@ -1759,6 +1776,50 @@
                 `;
                 videoGallery.appendChild(card);
             });
+
+            // 2. Fetch fresh Facebook Page videos in background
+            try {
+                const res = await fetch(`${API_URL}/videos`, {
+                    headers: { 'x-app-auth': 'sahchar-app-client-secure-2026' }
+                });
+                const data = await res.json();
+                if (data.success && data.videos && data.videos.length > 0) {
+                    videoGallery.innerHTML = '';
+                    data.videos.forEach(v => {
+                        const card = document.createElement('div');
+                        card.className = 'video-card';
+                        if (v.source && !v.source.includes('expire')) {
+                            card.innerHTML = `
+                                <video controls preload="none" poster="${v.picture}">
+                                    <source src="${v.source}" type="video/mp4">
+                                    ब्राउज़र वीडियो सपोर्ट नहीं करता।
+                                </video>
+                                <div class="video-info">
+                                    <h4>“${v.name}”</h4>
+                                    <div class="buddha-message">
+                                        <a href="${v.link}" target="_blank" style="color:var(--primary); font-weight:bold;">▶ Facebook पर देखें</a>
+                                    </div>
+                                </div>
+                            `;
+                        } else {
+                            card.innerHTML = `
+                                <div style="position:relative; padding-top:56.25%; background:#000;">
+                                    <img src="${v.picture}" alt="${v.name}" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover;" onerror="this.src='https://images.unsplash.com/photo-1543807535-eceef0bc6599?auto=format&fit=crop&w=800&q=80'" />
+                                </div>
+                                <div class="video-info">
+                                    <h4>“${v.name}”</h4>
+                                    <div class="buddha-message">
+                                        <a href="${v.link}" target="_blank" style="color:var(--primary); font-weight:bold;">▶ Facebook Reel देखें</a>
+                                    </div>
+                                </div>
+                            `;
+                        }
+                        videoGallery.appendChild(card);
+                    });
+                }
+            } catch (e) {
+                console.warn("Background video sync note:", e);
+            }
         }
 
         // ============================================================ //
@@ -1768,11 +1829,12 @@
             const gallery = document.getElementById('image-gallery');
             if (!gallery) return;
 
+            // 1. Render immediate fallback Unsplash images so gallery is NEVER blank (fixed for GitHub Pages)
             const imageFiles = [
-                { name: "Serene Meditation", download_url: "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80" },
-                { name: "Peaceful Statue", download_url: "https://images.unsplash.com/photo-1508873696983-2df5c92091c7?auto=format&fit=crop&w=800&q=80" },
-                { name: "Temple Harmony", download_url: "https://images.unsplash.com/photo-1561736778-92e52b7769ef?auto=format&fit=crop&w=800&q=80" },
-                { name: "Buddha Wisdom", download_url: "https://images.unsplash.com/photo-1609137144813-7f9f7e972b97?auto=format&fit=crop&w=800&q=80" }
+                { name: "Buddha Meditation", download_url: "https://images.unsplash.com/photo-1543807535-eceef0bc6599?auto=format&fit=crop&w=800&q=80" },
+                { name: "Zen Peace", download_url: "https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?auto=format&fit=crop&w=800&q=80" },
+                { name: "Meditation Sunrise", download_url: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80" },
+                { name: "Temple Nature", download_url: "https://images.unsplash.com/photo-1528715471579-d1bcf0ba1e83?auto=format&fit=crop&w=800&q=80" }
             ];
 
             gallery.innerHTML = '';
@@ -1781,11 +1843,221 @@
                 img.src = file.download_url;
                 img.alt = file.name;
                 img.loading = 'lazy';
+                img.style.cursor = 'pointer';
                 gallery.appendChild(img);
             });
+
+            // 2. Fetch fresh Facebook page gallery images in background from Motivational Video Page
+            try {
+                const res = await fetch(`${API_URL}/gallery-sync`, {
+                    headers: { 'x-app-auth': 'sahchar-app-client-secure-2026' }
+                });
+                const data = await res.json();
+                const imageList = (data.images && data.images.length > 0)
+                    ? data.images
+                    : (data.items && data.items.length > 0)
+                        ? data.items.filter(it => it.type === 'photo').map(it => ({
+                            name: it.title,
+                            download_url: it.url,
+                            url: it.url,
+                            link: it.id ? `https://facebook.com/${it.id}` : (it.url || '#')
+                        }))
+                        : [];
+
+                if (imageList.length > 0) {
+                    gallery.innerHTML = '';
+                    imageList.forEach(file => {
+                        const img = document.createElement('img');
+                        img.src = file.download_url || file.url;
+                        img.alt = file.name || "Sahchar Gallery";
+                        img.loading = 'lazy';
+                        img.style.cursor = 'pointer';
+                        img.onclick = () => window.open(file.link || file.download_url || file.url, '_blank');
+                        gallery.appendChild(img);
+                    });
+                    console.log(`[Gallery Sync] ${imageList.length} images synced from FB Page`);
+                }
+            } catch (e) {
+                console.warn("Background gallery sync note (using fallback):", e);
+            }
         }
 
         // ============================================================ //
+        
+        let lastGeneratedThought = "";
+        let lastGeneratedImageUrl = "";
+
+        function shareThoughtFacebook() {
+            if (!lastGeneratedThought && !lastGeneratedImageUrl) {
+                alert('कृपया पहले नया विचार उत्पन्न करें।');
+                return;
+            }
+            const hashtags = "#BuddhaQuotes #MotivationalThoughts #Buddha #SahcharAI #Peace";
+            const fullCaption = `“${lastGeneratedThought}”\n\n— भगवान बुद्ध 🪷\n\n${hashtags}\n\n👉 https://prakash4every.github.io/sahchar/`;
+
+            // Auto copy text and hashtags to user's clipboard
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(fullCaption).catch(e => console.warn(e));
+            }
+
+            const statusDiv = document.getElementById('aiPostStatus');
+            if (statusDiv) {
+                statusDiv.innerHTML = `
+                    <div style="background: #eff6ff; border: 2px solid #3b82f6; border-radius: 12px; padding: 14px; margin-top: 12px; color: #1e40af; font-size: 0.95rem; text-align: left; line-height: 1.5; box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);">
+                        <div style="font-weight: 700; font-size: 1rem; margin-bottom: 4px; display: flex; align-items: center; gap: 6px;">
+                            <span>📋</span> <span>विचार और #हैशटैग स्वतः कॉपी हो गए हैं!</span>
+                        </div>
+                        Facebook विंडो में <b>"What's on your mind"</b> बॉक्स पर क्लिक करके <b>Paste (Ctrl + V)</b> करें।<br>
+                        <div style="margin-top: 8px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+                            <button onclick="copyThoughtToClipboard()" class="btn" style="padding: 5px 12px; font-size: 0.85rem; background: #2563eb; color: #ffffff;">📋 दोबारा कॉपी करें</button>
+                            <span style="font-size: 0.85rem; color: #475569;">हैशटैग और बुद्ध विचार दोनों आ जाएँगे!</span>
+                        </div>
+                    </div>
+                `;
+            }
+
+            const shareUrl = lastGeneratedImageUrl || window.location.href;
+            const fbShareUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}&quote=${encodeURIComponent(fullCaption)}&hashtag=${encodeURIComponent('#BuddhaQuotes')}`;
+            window.open(fbShareUrl, '_blank', 'width=620,height=580,scrollbars=yes,resizable=yes');
+        }
+
+        function shareThoughtTwitter() {
+            const tweetText = `“${lastGeneratedThought || 'बुद्ध विचार'}”\n\n— भगवान बुद्ध 🪷\n`;
+            const tweetUrl = lastGeneratedImageUrl || 'https://prakash4every.github.io/sahchar/';
+            const xShareUrl = `https://x.com/intent/tweet?text=${encodeURIComponent(tweetText)}&url=${encodeURIComponent(tweetUrl)}&hashtags=BuddhaQuotes,SahcharAI,Motivation,Peace`;
+            window.open(xShareUrl, '_blank', 'width=600,height=500,scrollbars=yes,resizable=yes');
+        }
+
+        function shareThoughtWhatsApp() {
+            const hashtags = "#BuddhaQuotes #MotivationalThoughts #Buddha #SahcharAI";
+            const msg = `🌅 *आज का बुद्ध विचार:*\n\n"${lastGeneratedThought}"\n\n— भगवान बुद्ध 🪷\n\n${hashtags}\n\nचित्र देखें: ${lastGeneratedImageUrl || ''}\n\n👉 अधिक प्रेरणादायक विचारों के लिए:\nhttps://prakash4every.github.io/sahchar/`;
+            window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+
+        function copyThoughtToClipboard() {
+            if (!lastGeneratedThought) return;
+            const hashtags = "#BuddhaQuotes #MotivationalThoughts #Buddha #SahcharAI #Peace";
+            const textToCopy = `“${lastGeneratedThought}”\n\n— भगवान बुद्ध 🪷\n\n${hashtags}\n\n👉 ${lastGeneratedImageUrl || 'https://prakash4every.github.io/sahchar/'}`;
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                const copyBtn = document.getElementById('copyThoughtBtn');
+                if (copyBtn) {
+                    const prevText = copyBtn.textContent;
+                    copyBtn.textContent = '✅ विचार व #हैशटैग कॉपी!';
+                    setTimeout(() => { copyBtn.textContent = prevText; }, 2500);
+                }
+                const statusDiv = document.getElementById('aiPostStatus');
+                if (statusDiv) {
+                    statusDiv.innerHTML = '<div style="background: #ecfdf5; border: 1px solid #10b981; border-radius: 8px; padding: 8px 12px; margin-top: 8px; color: #065f46; font-weight: 600; font-size: 0.9rem;">✅ विचार और #हैशटैग कॉपी हो गए हैं! Facebook में "What\'s on your mind" पर Paste (Ctrl+V) करें।</div>';
+                }
+            }).catch(() => {
+                alert('विचार क्लिपबोर्ड पर कॉपी हो गया!');
+            });
+        }
+
+        function generateAIThoughtForWeb() {
+            const btn = document.getElementById('generateThoughtBtn');
+            const regenBtn = document.getElementById('regenerateThoughtBtn');
+            const postBtn = document.getElementById('postToFbBtn');
+            const shareFbBtn = document.getElementById('shareFbThoughtBtn');
+            const shareTwBtn = document.getElementById('shareTwitterThoughtBtn');
+            const shareWaBtn = document.getElementById('shareWhatsAppThoughtBtn');
+            const copyBtn = document.getElementById('copyThoughtBtn');
+            const spinner = document.getElementById('aiThoughtSpinner');
+            const previewContainer = document.getElementById('aiThoughtPreviewContainer');
+            const statusDiv = document.getElementById('aiPostStatus');
+
+            btn.disabled = true;
+            if (regenBtn) regenBtn.disabled = true;
+            if (postBtn) postBtn.style.display = 'none';
+            if (shareFbBtn) shareFbBtn.style.display = 'none';
+            if (shareTwBtn) shareTwBtn.style.display = 'none';
+            if (shareWaBtn) shareWaBtn.style.display = 'none';
+            if (copyBtn) copyBtn.style.display = 'none';
+            spinner.classList.add('active');
+            statusDiv.textContent = '';
+            previewContainer.style.display = 'none';
+
+            fetch(`${API_URL}/generate-thought`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }
+            })
+            .then(res => res.json())
+            .then(data => {
+                spinner.classList.remove('active');
+                btn.disabled = false;
+                if (regenBtn) regenBtn.disabled = false;
+                if (data.success && data.imageUrl && data.thought) {
+                    lastGeneratedThought = data.thought;
+                    lastGeneratedImageUrl = data.imageUrl;
+
+                    document.getElementById('aiThoughtImg').src = data.imageUrl;
+                    document.getElementById('aiThoughtText').textContent = `“${data.thought}”`;
+                    previewContainer.style.display = 'block';
+                    if (regenBtn) regenBtn.style.display = 'inline-block';
+                    if (shareFbBtn) shareFbBtn.style.display = 'inline-block';
+                    if (shareTwBtn) shareTwBtn.style.display = 'inline-block';
+                    if (shareWaBtn) shareWaBtn.style.display = 'inline-block';
+                    if (copyBtn) copyBtn.style.display = 'inline-block';
+                    if (postBtn) postBtn.style.display = 'inline-block';
+                    btn.textContent = '✨ नया AI विचार बनाएं';
+                } else {
+                    alert('विचार उत्पन्न करने में विफल: ' + (data.error || 'अज्ञात त्रुटि'));
+                }
+            })
+            .catch(err => {
+                spinner.classList.remove('active');
+                btn.disabled = false;
+                if (regenBtn) regenBtn.disabled = false;
+                alert('कनेक्शन त्रुटि: ' + err.message);
+            });
+        }
+
+        function postThoughtToFacebook() {
+            if (!lastGeneratedThought || !lastGeneratedImageUrl) {
+                alert('कृपया पहले नया विचार उत्पन्न करें।');
+                return;
+            }
+            const postBtn = document.getElementById('postToFbBtn');
+            const statusDiv = document.getElementById('aiPostStatus');
+            postBtn.disabled = true;
+            postBtn.textContent = '⏳ पेज पर पोस्ट हो रहा है...';
+            statusDiv.style.color = '#b45309';
+            statusDiv.textContent = 'फेसबुक पेज पर पोस्ट भेजा जा रहा है...';
+
+            fetch(`${API_URL}/daily-post`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify({ thought: lastGeneratedThought, imageUrl: lastGeneratedImageUrl })
+            })
+            .then(res => res.json())
+            .then(data => {
+                postBtn.disabled = false;
+                postBtn.textContent = '🚀 पेज ऑटो-पोस्ट';
+                if (data.success || data.postId) {
+                    statusDiv.style.color = '#10b981';
+                    statusDiv.innerHTML = `✅ Facebook पेज पर पोस्ट हो गया! <a href="${data.link || ('https://facebook.com/' + data.postId)}" target="_blank" style="color:#2563eb; text-decoration:underline; font-weight:bold;">यहाँ देखें</a>`;
+                } else {
+                    const errStr = JSON.stringify(data.error || data);
+                    if (errStr.includes('publish_actions') || errStr.includes('permission') || errStr.includes('200')) {
+                        statusDiv.style.color = '#1d4ed8';
+                        statusDiv.innerHTML = `💡 <b>Facebook Share Dialog:</b> Meta सुरक्षा नीति के तहत सीधे Facebook पर शेयर करें:<br><button onclick="shareThoughtFacebook()" class="btn" style="background:#1877f2; margin-top:8px; display:inline-block;">📘 Facebook पर तुरंत शेयर करें</button>`;
+                        shareThoughtFacebook();
+                    } else {
+                        statusDiv.style.color = '#dc2626';
+                        statusDiv.textContent = '❌ पोस्ट विफल: ' + (data.error?.message || errStr);
+                    }
+                }
+            })
+            .catch(err => {
+                postBtn.disabled = false;
+                postBtn.textContent = '🚀 पेज ऑटो-पोस्ट';
+                statusDiv.style.color = '#1d4ed8';
+                statusDiv.innerHTML = `💡 <b>Facebook Share Dialog:</b> <button onclick="shareThoughtFacebook()" class="btn" style="background:#1877f2; margin-top:6px;">📘 Facebook पर शेयर करें</button>`;
+                shareThoughtFacebook();
+            });
+        }
+  
+
         // ===== CHATBOT SCRIPT ===== //
         // ============================================================ //
 
@@ -1885,16 +2157,18 @@
             return "💬 Chat";
         }
 
+        function getPersistentSessionId(){let s=localStorage.getItem('sahchar_session_id');if(!s){s='web_user_'+Date.now()+'_'+Math.random().toString(36).substring(2,7);localStorage.setItem('sahchar_session_id',s);}return s;}
+
         function generateImage(prompt) {
             showTyping(true);
             addMsg("🎨 इमेज जनरेट हो रही है...", "bot", "🎨 Image");
             fetch(`${API_URL}/generate`, {
                 method: "POST",
                 headers: {
-                    "Content-Type": "application/json",
-                    "x-app-auth": "sahchar-app-client-secure-2026"
+                    'Content-Type': 'application/json',
+                    'x-app-auth': 'sahchar-app-client-secure-2026'
                 },
-                body: JSON.stringify({ prompt: prompt, sessionId: "web_user_" + Date.now() })
+                body: JSON.stringify({ prompt: prompt, sessionId: getPersistentSessionId() })
             })
             .then(res => res.json())
             .then(data => {
@@ -1928,26 +2202,19 @@
             fetch(`${API_URL}/generate`, {
                 method: "POST",
                 headers: {
-                    "Content-Type": "application/json",
-                    "x-app-auth": "sahchar-app-client-secure-2026"
+                    'Content-Type': 'application/json',
+                    'x-app-auth': 'sahchar-app-client-secure-2026'
                 },
-                body: JSON.stringify({ prompt: prompt, model: "video", sessionId: "web_user_" + Date.now() })
+                body: JSON.stringify({ prompt: prompt, model: "video", sessionId: getPersistentSessionId() })
             })
-            .then(async res => {
-                if (!res.ok) {
-                    const rawText = await res.text();
-                    console.error("Raw Video Error:", rawText);
-                    throw new Error("API limit or server error");
-                }
-                return res.json();
-            })
+            .then(res => res.json())
             .then(data => {
                 showTyping(false);
                 const msgs = messagesDiv.querySelectorAll('.sahcharMsg');
-                if (msgs.length > 0 && msgs[msgs.length-1].innerText.includes('जनरेट हो रहा है')) {
+                if (msgs.length > 0 && msgs[msgs.length-1].innerText.includes('जनरेट हो रही है')) {
                     msgs[msgs.length-1].remove();
                 }
-                const videoUrl = data.videoUrl || data.url;
+                const videoUrl = data.videoUrl;
                 if (videoUrl) {
                     addVideoMsg("✅ ये रहा आपका वीडियो:", videoUrl, "🎬 Video");
                     speakSahchar("ये रहा आपका वीडियो");
@@ -1958,97 +2225,31 @@
             .catch(err => {
                 showTyping(false);
                 const msgs = messagesDiv.querySelectorAll('.sahcharMsg');
-                if (msgs.length > 0 && msgs[msgs.length-1].innerText.includes('जनरेट हो रहा है')) {
+                if (msgs.length > 0 && msgs[msgs.length-1].innerText.includes('जनरेट हो रही है')) {
                     msgs[msgs.length-1].remove();
                 }
-                addMsg("⚠️ वीडियो जनरेट करने वाली सर्विस अभी व्यस्त है। कृपया कुछ देर बाद प्रयास करें।", "bot", "🎬 Video");
+                addMsg("❌ वीडियो जनरेट करने में त्रुटि हुई।", "bot", "🎬 Video");
                 console.error("Video gen error:", err);
             });
         }
 
-        function handleChatFileUpload(event) {
-            const file = event.target.files[0];
-            if (!file) return;
-            const fileName = file.name;
-            const mimeType = file.type || "image/jpeg";
-            addMsg(`📄 Uploading ${fileName}...`, "user");
-            showTyping(true);
-
-            const reader = new FileReader();
-            reader.onload = function(e) {
-                const base64String = e.target.result.split(',')[1];
-                fetch(`${API_URL}/vision`, {
-                    method: "POST",
-                    headers: {
-                        "Content-Type": "application/json",
-                        "x-app-auth": "sahchar-app-client-secure-2026"
-                    },
-                    body: JSON.stringify({
-                        image: base64String,
-                        mimeType: mimeType,
-                        message: "Analyze this file: " + fileName,
-                        sessionId: "web_user_" + Date.now()
-                    })
-                })
-                .then(res => res.json())
-                .then(data => {
-                    showTyping(false);
-                    const reply = data.reply || data.message || "फ़ाइल का विश्लेषण सफल रहा। 🙏";
-                    addMsg(reply, "bot", "📄 Vision");
-                    speakSahchar(reply);
-                })
-                .catch(err => {
-                    showTyping(false);
-                    addMsg("❌ फ़ाइल विश्लेषण में त्रुटि हुई।", "bot");
-                    console.error("Vision upload error:", err);
-                });
-            };
-            reader.readAsDataURL(file);
-            event.target.value = '';
-        }
-
-        function sendSahcharMsg() {
-            const msg = inputField.value.trim();
-            if (!msg) return;
-            const feature = detectFeature(msg);
-            addMsg(msg, "user");
-            inputField.value = "";
-            showTyping(true);
-            let cleanMsg = msg.replace(/[\u{1F600}-\u{1F6FF}]/gu, '').trim();
-            if (!cleanMsg) { showTyping(false); addMsg("⚠️ कृपया टेक्स्ट लिखें।", "bot"); return; }
-
-            if (feature === "🎨 Image") {
-                let prompt = cleanMsg.replace(/तस्वीर\s*(बनाओ|दो|दिखाओ)/gi, '').replace(/इमेज\s*(बनाओ|दो|दिखाओ)/gi, '').replace(/image|picture|draw/gi, '').trim();
-                if (!prompt) prompt = cleanMsg;
-                generateImage(prompt);
-                return;
-            }
-
-            if (feature === "🎬 Video") {
-                let prompt = cleanMsg.replace(/वीडियो\s*(बनाओ|दो|दिखाओ)/gi, '').replace(/video/gi, '').trim();
-                if (!prompt) prompt = cleanMsg;
-                generateVideo(prompt);
-                return;
-            }
-
-            fetch(`${API_URL}/chat`, {
-                method: "POST",
-                headers: {
-                'x-app-auth': 'sahchar-app-client-secure-2026', "Content-Type": "application/json", "Accept": "application/json" },
-                body: JSON.stringify({ message: cleanMsg, sessionId: "web_user_" + Date.now() })
-            })
-            .then(res => res.json())
-            .then(data => {
-                showTyping(false);
-                const reply = data.reply || data.message || "क्षमा करें, उत्तर नहीं मिला। 🙏";
-                addMsg(reply, "bot", feature);
-                speakSahchar(reply);
-            })
-            .catch(err => {
-                showTyping(false);
-                addMsg("सर्वर से संपर्क नहीं हो पाया। 🙏", "bot");
-                console.error("Chat error:", err);
-            });
+        let isSendingMsg = false;
+        let currentAbortController = null;
+        function sendSahcharMsg(){
+          if(isSendingMsg) return;
+          const msg=inputField.value.trim(); if(!msg) return;
+          const now=Date.now(); const last=parseInt(localStorage.getItem('sahchar_last_send')||'0'); if(now-last<1200) return; localStorage.setItem('sahchar_last_send',now.toString());
+          isSendingMsg=true; const btn=document.getElementById('sendBtn'); if(btn){btn.disabled=true; btn.style.opacity='0.5';}
+          const feature=detectFeature(msg); addMsg(msg,'user'); inputField.value=''; showTyping(true);
+          let cleanMsg=msg; try{cleanMsg=msg.replace(/[\u{1F600}-\u{1F6FF}]/gu,'').trim();}catch(e){cleanMsg=msg;}
+          if(!cleanMsg){showTyping(false); isSendingMsg=false; if(btn){btn.disabled=false; btn.style.opacity='1';} return;}
+          if(cleanMsg.toLowerCase().includes('image')||cleanMsg.includes('तस्वीर')||cleanMsg.includes('इमेज')){isSendingMsg=false; if(btn){btn.disabled=false; btn.style.opacity='1';} generateImage(cleanMsg); return;}
+          if(cleanMsg.toLowerCase().includes('video')||cleanMsg.includes('वीडियो')){isSendingMsg=false; if(btn){btn.disabled=false; btn.style.opacity='1';} generateVideo(cleanMsg); return;}
+          if(currentAbortController){try{currentAbortController.abort();}catch(e){}} currentAbortController=new AbortController();
+          fetch(`${API_URL}/chat`,{method:'POST',headers:{'x-app-auth':'sahchar-app-client-secure-2026','Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({message:cleanMsg,sessionId:getPersistentSessionId(),deviceId:getPersistentSessionId()}),signal:currentAbortController.signal})
+          .then(r=>{if(!r.ok) throw new Error('HTTP '+r.status); return r.json();})
+          .then(d=>{showTyping(false); isSendingMsg=false; if(btn){btn.disabled=false; btn.style.opacity='1';} addMsg(d.reply||d.message||'क्षमा करें','bot',feature);})
+          .catch(e=>{showTyping(false); isSendingMsg=false; if(btn){btn.disabled=false; btn.style.opacity='1';} if(e.name==='AbortError') return; addMsg('सर्वर धीमा है, फिर से प्रयास करें 🙏','bot');});
         }
 
         function startSahcharVoice() {
@@ -2094,6 +2295,11 @@
         }
 
         function selectFeature(icon, label, prompt) {
+            if (label === 'Document') {
+                closeFeatureModal();
+                document.getElementById('fileUploadInput').click();
+                return;
+            }
             selectedFeature = { icon, label, prompt };
             document.getElementById("featurePromptLabel").innerHTML = `${icon} ${label}: अपना प्रश्न लिखें`;
             document.getElementById("featurePromptInput").placeholder = `जैसे: ${prompt}`;
