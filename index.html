@@ -1341,27 +1341,30 @@
     <!-- ============================================================ -->
     <!-- ===== AI THOUGHT & FACEBOOK POST WIDGET ===== -->
     <!-- ============================================================ -->
-    <section style="padding: 3rem 1rem; max-width: 900px; margin: 0 auto; text-align: center;">
-        <div class="card" style="background: white; border-radius: 24px; padding: 2.5rem; box-shadow: var(--shadow);">
-            <h3 style="font-family: 'Noto Serif Devanagari', serif; color: var(--primary); font-size: 1.8rem; margin-bottom: 0.8rem;">🌿 नया AI विचार और Facebook ऑटो-पोस्ट</h3>
-            <p style="color: var(--text-light); margin-bottom: 1.8rem;">एक क्लिक में नया AI बुद्ध विचार (नए सुंदर लेआउट के साथ) बनाएं, और सीधे Facebook पेज पर साझा करें।</p>
+    <section style="padding: 3.5rem 1rem; max-width: 960px; margin: 0 auto; text-align: center;">
+        <div class="card" style="background: linear-gradient(180deg, #ffffff 0%, #fffdf5 100%); border-radius: 28px; padding: 2.8rem 2rem; box-shadow: 0 20px 50px rgba(15, 61, 46, 0.10); border: 1px solid rgba(217, 119, 6, 0.18); border-top: 5px solid #d97706;">
+            <span style="display: inline-block; background: linear-gradient(135deg, #ecfdf5, #fef3c7); color: #0f3d2e; font-size: 0.82rem; font-weight: 700; padding: 6px 14px; border-radius: 999px; margin-bottom: 1rem; letter-spacing: 0.4px; border: 1px solid rgba(15, 61, 46, 0.12);">🪷 बुद्ध वचन एवं आंबेडकर विचार • शुद्ध हिंदी AI</span>
+            <h3 style="font-family: 'Noto Serif Devanagari', serif; color: var(--primary); font-size: 1.95rem; font-weight: 700; margin-bottom: 0.7rem; line-height: 1.35;">🌿 नया AI विचार और Facebook ऑटो-पोस्ट</h3>
+            <p style="color: #57534e; margin: 0 auto 1.9rem; max-width: 600px; font-size: 1.02rem; line-height: 1.6;">एक क्लिक में नया प्रामाणिक बुद्ध विचार (सुंदर HD कार्ड सहित) बनाएं और सीधे Facebook, Twitter (X) व WhatsApp पर साझा करें।</p>
 
-            <div id="aiThoughtPreviewContainer" style="display: none; margin-bottom: 1.5rem; text-align: center;">
-                <img id="aiThoughtImg" src="" alt="Buddha Thought Preview" style="width: 100%; max-width: 450px; height: auto; border-radius: 16px; box-shadow: 0 12px 30px rgba(0,0,0,0.2); margin: 0 auto 1rem; display: block;" />
-                <p id="aiThoughtText" style="font-family: 'Noto Serif Devanagari', serif; font-size: 1.25rem; font-weight: 600; color: var(--primary); max-width: 650px; margin: 0 auto 1.2rem; line-height: 1.6;"></p>
-                <div id="aiPostStatus" style="font-weight: 500; margin-bottom: 1rem; font-size: 0.95rem;"></div>
+            <div id="aiThoughtPreviewContainer" style="display: none; margin-bottom: 1.8rem; text-align: center;">
+                <img id="aiThoughtImg" src="" alt="Buddha Thought Preview" style="width: 100%; max-width: 440px; height: auto; border-radius: 20px; box-shadow: 0 18px 40px rgba(0,0,0,0.22); margin: 0 auto 1.25rem; display: block; border: 3px solid rgba(217, 119, 6, 0.25);" />
+                <div style="background: linear-gradient(135deg, #fefce8, #f0fdf4); border-left: 4px solid #d97706; border-radius: 14px; padding: 1.1rem 1.4rem; max-width: 660px; margin: 0 auto 1.2rem; box-shadow: 0 4px 14px rgba(0,0,0,0.05);">
+                    <p id="aiThoughtText" style="font-family: 'Noto Serif Devanagari', serif; font-size: 1.25rem; font-weight: 600; color: #0f3d2e; margin: 0; line-height: 1.65;"></p>
+                </div>
+                <div id="aiPostStatus" style="font-weight: 600; margin-bottom: 0.8rem; font-size: 0.95rem;"></div>
             </div>
 
-            <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
-                <button id="generateThoughtBtn" class="btn" onclick="generateAIThoughtForWeb()">✨ नया AI विचार बनाएं</button>
-                <button id="regenerateThoughtBtn" class="btn wisdom-btn-secondary" style="display: none; background: #e2e8f0; color: var(--text-dark);" onclick="generateAIThoughtForWeb()">🔄 Dobara Banayein</button>
+            <div style="display: flex; justify-content: center; gap: 11px; flex-wrap: wrap; max-width: 720px; margin: 0 auto;">
+                <button id="generateThoughtBtn" class="btn" style="background: linear-gradient(135deg, #0f5132, #198754); box-shadow: 0 8px 20px rgba(15, 81, 50, 0.24);" onclick="generateAIThoughtForWeb()">✨ नया AI विचार बनाएं</button>
+                <button id="regenerateThoughtBtn" class="btn wisdom-btn-secondary" style="display: none; background: #f1f5f9; color: #0f172a; border: 1px solid #cbd5e1;" onclick="generateAIThoughtForWeb()">🔄 दोबारा बनाएं</button>
                 <button id="shareFbThoughtBtn" class="btn" style="display: none; background: #1877f2;" onclick="shareThoughtFacebook()">📘 Facebook पर शेयर करें</button>
-                <button id="shareTwitterThoughtBtn" class="btn" style="display: none; background: linear-gradient(135deg, #000000, #1f2937); color: #ffffff;" onclick="shareThoughtTwitter()">𝕏 Twitter (X) शेयर</button>
+                <button id="shareTwitterThoughtBtn" class="btn" style="display: none; background: linear-gradient(135deg, #0f172a, #334155); color: #ffffff;" onclick="shareThoughtTwitter()">𝕏 Twitter (X) शेयर</button>
                 <button id="shareWhatsAppThoughtBtn" class="btn" style="display: none; background: #25D366; color: #ffffff;" onclick="shareThoughtWhatsApp()">💬 WhatsApp शेयर</button>
                 <button id="copyThoughtBtn" class="btn" style="display: none; background: #475569; color: #ffffff;" onclick="copyThoughtToClipboard()">📋 विचार व #हैशटैग कॉपी</button>
-                <button id="postToFbBtn" class="btn" style="display: none; background: #2563eb;" onclick="postThoughtToFacebook()">🚀 पेज ऑटो-पोस्ट</button>
+                <button id="postToFbBtn" class="btn" style="display: none; background: linear-gradient(135deg, #2563eb, #1d4ed8);" onclick="postThoughtToFacebook()">🚀 पेज ऑटो-पोस्ट</button>
             </div>
-            <div id="aiThoughtSpinner" class="thought-spinner" style="margin-top: 1rem;"></div>
+            <div id="aiThoughtSpinner" class="thought-spinner" style="margin-top: 1.2rem;"></div>
         </div>
     </section>
   
